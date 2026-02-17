@@ -1,0 +1,13 @@
+src/
+├── admin/
+│   ├── AdminDashboard.jsx
+│   ├── AdminStatsCards.jsx
+│   ├── TopProductsTable.jsx
+│   ├── RecentOrdersTable.jsx
+│
+├── payments/
+│   ├── PaymentPage.jsx
+│   ├── PaymentSuccess.jsx
+│
+├── routes/
+│   └── AdminRoute.jsx
